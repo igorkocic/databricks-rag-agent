@@ -1,0 +1,5 @@
+{"question": "How long do I have to file a claim?", "expected": "30 days", "source": "claims_policy.md"}
+{"question": "When will an approved claim be paid?", "expected": "Within 10 business days", "source": "claims_policy.md"}
+{"question": "Can I appeal a rejection?", "expected": "Yes, within 60 days", "source": "claims_policy.md"}
+{"question": "Is flood damage covered by home insurance?", "expected": "Only with the flood add-on", "source": "coverage.md"}
+{"question": "What is the car deductible?", "expected": "300 dollars", "source": "coverage.md"}
